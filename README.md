@@ -36,12 +36,11 @@ Em aprendizado e desenvolvimento:
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=python,github&theme=dark" height="48" />
 
 <img src="https://univali-lite.github.io/Portugol-Studio/assets/img/logo.png" height="48" width="48" style="background-color: #242938; padding: 7px; border-radius: 12px; vertical-align: middle;" />
 
 </div>
-
 **Em constante evolução:** novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
 
 ##  Estatísticas do GitHub
@@ -55,16 +54,6 @@ Em aprendizado e desenvolvimento:
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=pedrobytez&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-##  Atividade no GitHub
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=pedrobytez&theme=tokyo-night&hide_border=true" />
 
 </div>
 
