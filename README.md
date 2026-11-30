@@ -41,7 +41,7 @@ Em aprendizado e desenvolvimento:
 <img src="https://univali-lite.github.io/Portugol-Studio/assets/img/logo.png" height="48" width="48" style="background-color: #242938; padding: 7px; border-radius: 12px; vertical-align: middle;" />
 
 </div>
-**Em constante evolução:** novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
+Em constante evolução: novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
 
 ##  Estatísticas do GitHub
 
