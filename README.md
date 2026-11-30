@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 👨‍💻 Pedro Arthur
+#  Pedro Arthur
 
 ### Desenvolvedor em formação | Estudante de Desenvolvimento de Sistemas
 
@@ -15,24 +15,24 @@
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
 Olá! Sou **Pedro Arthur Gomes Araujo**, estudante de Desenvolvimento de Sistemas na **EEEP Maria Carmem Vieira Moreira**.
 
 Tenho interesse em tecnologia, programação e desenvolvimento de software. Estou construindo minha jornada na área de tecnologia, buscando aprender novas ferramentas, desenvolver projetos e aprimorar minhas habilidades.
 
-- 🎓 Estudante de Desenvolvimento de Sistemas.
-- 💻 Interessado em programação e tecnologia.
-- 🌱 Sempre aprendendo e evoluindo.
-- 🎯 Objetivo: me tornar um desenvolvedor cada vez melhor.
+-  Estudante de Desenvolvimento de Sistemas.
+-  Interessado em programação e tecnologia.
+-  Sempre aprendendo e evoluindo.
+-  Objetivo: me tornar um desenvolvedor cada vez melhor.
 
 ---
 
-## 💻 Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 Atualmente, estou aprendendo programação e desenvolvimento de sistemas. Ao longo do curso, pretendo conhecer e aprimorar minhas habilidades em diferentes tecnologias e ferramentas.
 
-**📚 Em aprendizado e desenvolvimento:**
+** Em aprendizado e desenvolvimento:**
 
 <div align="center">
 
@@ -42,9 +42,9 @@ Atualmente, estou aprendendo programação e desenvolvimento de sistemas. Ao lon
 
 </div>
 
-**🚀 Em constante evolução:** novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
+**Em constante evolução:** novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
 
-## 📊 Estatísticas do GitHub
+##  Estatísticas do GitHub
 
 <div align="center">
 
@@ -60,7 +60,7 @@ Atualmente, estou aprendendo programação e desenvolvimento de sistemas. Ao lon
 
 ---
 
-## 📈 Atividade no GitHub
+##  Atividade no GitHub
 
 <div align="center">
 
@@ -70,7 +70,7 @@ Atualmente, estou aprendendo programação e desenvolvimento de sistemas. Ao lon
 
 ---
 
-## 📬 Contato
+##  Contato
 
 <div align="center">
 
