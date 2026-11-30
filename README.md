@@ -32,7 +32,7 @@ Tenho interesse em tecnologia, programação e desenvolvimento de software. Esto
 
 Atualmente, estou aprendendo programação e desenvolvimento de sistemas. Ao longo do curso, pretendo conhecer e aprimorar minhas habilidades em diferentes tecnologias e ferramentas.
 
-** Em aprendizado e desenvolvimento:**
+Em aprendizado e desenvolvimento:
 
 <div align="center">
 
