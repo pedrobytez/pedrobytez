@@ -43,16 +43,6 @@ Em aprendizado e desenvolvimento:
 </div>
 Em constante evolução: novas linguagens, ferramentas e tecnologias serão adicionadas conforme meu aprendizado avançar durante o curso de Desenvolvimento de Sistemas.
 
-##  Estatísticas do GitHub
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrobytez&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=pedrobytez&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
 ##  Contato
