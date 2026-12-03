@@ -45,8 +45,6 @@ Em constante evolução: novas linguagens, ferramentas e tecnologias serão adic
 
 ##  Estatísticas do GitHub
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pedrobytez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrobytez&layout=compact&theme=tokyonight&hide_border=true"/>
 
 <br/>
